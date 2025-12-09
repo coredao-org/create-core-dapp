@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "lint": "eslint ."
   },
   "author": "Core Contributor ",
   "repository": {
@@ -29,19 +30,37 @@
     "@tanstack/react-query": "5.55.3",
     "chalk": "4.1.2",
     "figlet": "1.8.1",
-    "next": "15.1.4",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "next": "^16.0.7",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
     "react-toastify": "11.0.5",
     "viem": "2.27.2",
     "wagmi": "2.14.11"
   },
   "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.2",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.17",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
     "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.3",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.2.0",
+    "@types/mocha": ">=9.1.0",
     "@types/node": "20.14.8",
-    "@types/react": "19.0.6",
-    "eslint-config-next": "15.1.7",
-    "hardhat": "2.23.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "chai": "^4.2.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.0.7",
+    "ethers": "^6.4.0",
+    "hardhat": "^2.26.0",
+    "hardhat-gas-reporter": "^1.0.8",
+    "minimatch": "^9",
+    "solidity-coverage": "^0.8.1",
+    "ts-node": ">=8.0.0",
+    "typechain": "^8.3.0",
     "typescript": "5.5.4"
   }
 }
